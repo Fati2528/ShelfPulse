@@ -1,0 +1,18 @@
+ShelfPulse — Test Cases
+
+Testing was performed using the bookstore's initial data.
+
+No.| Test Scenario| Expected Result| Actual Result| Status
+1| Sell 10 Atomic Habits| Bill ₹2700, stock 10| Bill ₹2700,stock 10| true
+2| Sell 5 Ikigai| discount 10%, stock 10|  discount 10%, stock 10| true
+3| Sell 19 copies of a ₹10 test item| No discount, bill ₹190 | No discount, bill ₹190|| true
+4| Enter quantity 0| Rejected and asked again| rejected and asked again| true
+5| Sell 21 Atomic Habits| Rejected because stock is 20| rejected | true
+6| Enter book number 7| Rejected and asked again| rejected and asked again| true
+7| Search " ATOMIC HABITS "| Book found| book found| true
+8| Search "Harry Potter"| Book not found| book not found| true
+9| Sell all 10 Deep Work copies, then try again| Out-of-stock message| out of stock messege appeared| true
+10| Open sales report before any sale| No sales yet| no sales| true
+11| Slow-mover test: start 20, sold 2, price ₹300| Offer price ₹240| offer price applied| true
+12| Slow-mover test: start 25, sold 5, price ₹200| Offer price ₹160| offer price applied| true
+
